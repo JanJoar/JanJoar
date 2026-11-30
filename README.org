@@ -5,6 +5,6 @@ increasingly technical world.
 
 Here are some recent blog posts of mine:
 
+- [[https://joarvarndt.se/passion.html][On the Passionate Life]]
 - [[https://joarvarndt.se/llm-programming.html][Large Language Models are Terrible at Programming]]
 - [[https://joarvarndt.se/democracy.html][We the People]]
-- [[https://joarvarndt.se/style.html][A Style Guide]]
