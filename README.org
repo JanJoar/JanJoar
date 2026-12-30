@@ -5,6 +5,6 @@ increasingly technical world.
 
 Here are some recent blog posts of mine:
 
+- [[https://joarvarndt.se/chinese-org.html][Mixing Chinese and Latin Script in Org-Mode and LaTeX]]
 - [[https://joarvarndt.se/pqc.html][Personally Moving to Post-Quantum Cryptography]]
 - [[https://joarvarndt.se/passion.html][On the Passionate Life]]
-- [[https://joarvarndt.se/llm-programming.html][Large Language Models are Terrible at Programming]]
